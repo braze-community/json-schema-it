@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.25](https://github.com/braze-community/json-schema-it/compare/v1.2.24...v1.2.25) (2026-12-03)
+
+
+### Build System
+
+* **deps:** bump @types/validator from 13.15.10 to 13.15.11 ([#1049](https://github.com/braze-community/json-schema-it/issues/1049)) ([bb31863](https://github.com/braze-community/json-schema-it/commit/bb318639c01467707b8b37518124df17e2ac7beb))
+
 ## [1.2.24](https://github.com/braze-community/json-schema-it/compare/v1.2.23...v1.2.24) (2026-04-10)
 
 
